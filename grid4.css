@@ -1,0 +1,84 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    grid-template-areas: "gr-head gr-head gr-head"
+                         "gr-art gr-art gr-nav" 
+                         "gr-aside-1 gr-aside-2 gr-aside-2"  
+                         "gr-foot gr-foot gr-foot";
+}
+
+header {
+    grid-area: gr-head;
+}
+
+nav {
+    grid-area: gr-nav;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(1, auto);
+    gap: 5px;
+    justify-content: center;
+}
+
+li {
+    border: 1px solid yellow;
+    border-radius: 5px;
+    background: yellow;
+    list-style-type: none;
+    padding: 5px 10px;
+}
+
+li a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+article {
+    grid-area: gr-art;
+}
+
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+
+.egyik {
+    grid-area: gr-aside-1;
+}
+
+.masik {
+    grid-area: gr-aside-2;
+}
+
+footer {
+    grid-area: gr-foot;
+}
+
+@media (max-width: 600px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: "gr-head"
+                             "gr-nav"
+                             "gr-art"   
+                             "gr-aside-1"
+                             "gr-aside-2"
+                             "gr-foot";
+    }
+
+    ul {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
