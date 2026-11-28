@@ -6,9 +6,10 @@
 
 main {
     display: grid;
-    grid-template-columns: 1fr 1fr 4fr;
-    grid-template-areas: "gr-head gr-head gr-nav"
-                         "gr-aside-1 gr-aside-2 gr-art"   
+    grid-template-columns: 2fr 2fr 1fr;
+    grid-template-areas: "gr-head gr-head gr-head"
+                         "gr-art gr-art gr-nav" 
+                         "gr-aside-1 gr-aside-2 gr-aside-2"  
                          "gr-foot gr-foot gr-foot";
 }
 
@@ -22,20 +23,21 @@ nav {
 
 ul {
     display: grid;
-    grid-template-columns: repeat(4, auto);
+    grid-template-columns: repeat(1, auto);
     gap: 5px;
-    justify-content: right;
+    justify-content: center;
 }
 
 li {
-    border: 1px solid yellow;
-    border-radius: 5px;
     background: yellow;
     list-style-type: none;
-    padding: 5px 10px;
 }
 
 li a {
+    display: block;   
+    border: 1px solid yellow;
+    border-radius: 5px;
+    padding: 5px 10px; 
     color: black;
     font-weight: bold;
     text-decoration: none;
@@ -44,6 +46,13 @@ li a {
 article {
     grid-area: gr-art;
 }
+
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
 
 .egyik {
     grid-area: gr-aside-1;

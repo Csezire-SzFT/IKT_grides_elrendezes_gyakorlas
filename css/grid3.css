@@ -6,10 +6,9 @@
 
 main {
     display: grid;
-    grid-template-columns: 1fr 4fr 1fr;
-    grid-template-areas: "gr-head gr-head gr-head"
-                         "gr-nav gr-nav gr-nav"   
-                         "gr-aside-1 gr-art gr-aside-2"
+    grid-template-columns: 1fr 1fr 4fr;
+    grid-template-areas: "gr-head gr-head gr-nav"
+                         "gr-aside-1 gr-aside-2 gr-art"   
                          "gr-foot gr-foot gr-foot";
 }
 
@@ -23,9 +22,9 @@ nav {
 
 ul {
     display: grid;
-    grid-template-columns: repeat(4, auto);
+    grid-template-columns: repeat(5, auto);
     gap: 5px;
-    justify-content: center;
+    justify-content: right;
 }
 
 li {
